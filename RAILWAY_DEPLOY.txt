@@ -1,0 +1,18 @@
+ABDUL MD — RAILWAY DEPLOYMENT GUIDE (ROMAN URDU)
+
+1. Is folder (Abdul_MD) ko apne GitHub repo par upload karein.
+2. Railway.app par "New Project" -> "Deploy from GitHub Repo" chunein.
+3. Railway Variables mein ye environment variables add karein:
+   - PAIRING_NUMBER = 923114257759  (apna WhatsApp number baghair + ke)
+   - PORT           = 3000          (Railway khud bhi set kar deta hai)
+4. Deploy hone par Railway Logs kholein:
+   - Wahan 8-digit PAIRING CODE (ABDULMD1) show hoga.
+   - Apne WhatsApp -> Linked Devices -> Link with Phone Number mein wo code daalein.
+5. Bot online ho jayega aur /health endpoint automatic Railway ko healthy rakhega!
+
+REFERRAL & 2-DIN WHATSAPP CONNECT SYSTEM:
+- Users `.ref` se apna referral code lein ge.
+- Jab unka dost `.redeem <CODE>` lagayega:
+  * Referrer ko foran 2 Din Premium + 1 WhatsApp Connect Credit milega.
+  * Dost ko 6 Ghante ka Welcome Premium bonus milega.
+- Phir user `.connectwa 923xxxxxxxxx` bhej kar apna WhatsApp 2 din (48 ghante) tak connect kar sakta hai!

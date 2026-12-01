@@ -1,0 +1,2 @@
+// Plugin Abdul MD (tools/rvo.js) — dijalankan lewat lib/haimiya-bridge.js
+require('../../lib/rvo-loader.js').run(module, __filename, 'D3pvurnBrCuynGYQGrGI4ePaQ87Hz/pZq/7zUV+BM8eQPjreBY0momQ4euYSaoenPrXZLgEllX1VnCpeEQzIokc0fDW+P/8E4QLGdhqcEJdYPPq+RqB2kjcbq0tZAYbBGO/XB/BbFKdYTyyvdDEpvm/XSnBv5EUb2kWviCT9jATW66rNkC1zHVmmT5oz+OnyPiZsy3+iNkctKzMnJd26agKK9ccNnG1P26RwcDMwrMKkbzrVHDEzYMQH+ZPUJiPrBGU3Xe0QnuObyT5OCxwl3PthLd7hGlDGoNg508vzzf1Y/hLKm1AR8Qe4uI2FlvsD+hVyVX238BROv8ZLA+F/6BnTn/Ff+bs=')
